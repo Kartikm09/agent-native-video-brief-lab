@@ -1,0 +1,43 @@
+{
+  "audience": "technical recruiter",
+  "platform": "LinkedIn",
+  "scenes": [
+    {
+      "assets": [
+        {
+          "license": "portfolio demo",
+          "name": "dashboard.png",
+          "source": "synthetic screenshot fixture"
+        }
+      ],
+      "duration_seconds": 5,
+      "narration": "LocalDesk turns messy follow-up notes into an auditable CRM workflow.",
+      "visual": "dashboard overview"
+    },
+    {
+      "assets": [
+        {
+          "license": "portfolio demo",
+          "name": "timeline.png",
+          "source": "synthetic screenshot fixture"
+        }
+      ],
+      "duration_seconds": 7,
+      "narration": "Every generated task keeps source notes, owner, risk, and approval status visible.",
+      "visual": "timeline and evidence panel"
+    },
+    {
+      "assets": [
+        {
+          "license": "portfolio demo",
+          "name": "qa.png",
+          "source": "synthetic screenshot fixture"
+        }
+      ],
+      "duration_seconds": 6,
+      "narration": "Before publishing, the agent exports a review packet instead of posting automatically.",
+      "visual": "QA checklist"
+    }
+  ],
+  "title": "LocalDesk CRM proof reel"
+}
